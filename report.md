@@ -1,70 +1,62 @@
 # 半導体業界 公開情報ダイジェスト
 
-- 対象期間: 2026年12月2日〜12月3日（日本時間）
-- 作成日: 2026年12月3日
-- 調査時点: 12月3日 05:01ごろ（日本時間）
+- 対象期間: 2026年12月3日〜12月4日（日本時間）
+- 作成日: 2026年12月4日
+- 調査時点: 12月4日 05:39ごろ（日本時間）
 - 国内重点: SCREENホールディングス、川崎重工業、東京エレクトロン
 
 ## エグゼクティブサマリー
 
-国内では、ラピダスの設計開発を支えるインド2拠点で約60人が稼働していると報じられた。住友化学と法政大学は、GaN基板を用いたX線画像取得の実証機を展示すると発表した。海外では、サムスン電子の平沢P5での建設進捗が報じられ、Marvellは光通信部品を手掛けるLumentumの買収に向けて米証券取引委員会（SEC）に登録届出書を提出した。
+大日本印刷は先端パッケージ向けガラスコア基板の量産ラインに430億円を投じ、マクセルは半導体工程用テープの生産能力を京都で約2倍にする。ロームはインドの顧客に採用された二輪車向け制御ICを公表した。海外では、Ayar LabsとMediaTekがTSMCの実装技術を使ったAI向け光エンジンの設計を完了した。
 
 ## 国内の半導体メーカーの動き
 
-### ラピダス向け設計開発拠点、インド2都市で約60人が稼働と報道
+### ロームの二輪車向けエンジン制御ICをインドのSEDEMACが採用
 
-- **報道日・発表日と段階** 12月2日にTECH+が人員規模を報道。ラピダスとHCLTechは10月26日に協業と2拠点の本格稼働を公表済み。
-- **概要と業界への影響** HCLTechのベンガルールとフブリの拠点が、ラピダス向けにマスク設計、プロセス設計キット（PDK）の開発、設計と製造技術の協調最適化などを担う。国内の先端ロジック開発に必要な設計環境と技術人材を補う取り組み。約60人という規模は報道による。[TECH+の報道](https://news.mynavi.jp/techplus/article/20261202-5456707/) ／ [HCLTechとラピダスの共同発表](https://www.hcltech.com/ja-jp/press-releases/rapidus-and-hcltech-announce-partnership-next-generation-semiconductor-technologies)
+- **発表日と段階** 12月3日、ロームが制御用ドライバIC「BD19001MUF-C」の開発とインドのSEDEMACによる採用を公表。評価用のリファレンスデザインも公開した。[ロームの発表](https://www.rohm.co.jp/news-detail?defaultGroupId=false&news-title=2026-12-03_news_engine-control-driver)
+- **用途** 300ccクラスまでの二輪車の燃料噴射制御が主な対象。点火ドライバー、電源、センサー入力を1チップに集積し、制御ユニットの外付け部品や実装面積を減らす。故障診断機能も備える。[ロームの製品説明](https://www.rohm.co.jp/news-detail?defaultGroupId=false&news-title=2026-12-03_news_engine-control-driver)
 
 ## 国内の装置・材料メーカーの動き
 
-### 住友化学と法政大学、GaN基板を使ったX線センサーの実証機を展示へ
+### 大日本印刷、先端実装向けガラスコア基板に430億円
 
-- **発表日・実施日と段階** 12月2日に基板の提供と展示計画を共同発表。法政大学はX線画像取得の初期実証を11月6日に発表し、11月9日に学会で報告した。12月9〜11日のSEMICON Japanで基板とセンサーチップを展示予定。
-- **概要と業界への影響** 40×40画素のGaNアレイを読み出しICに接続し、二次元のX線画像を取得。化合物半導体基板の応用先として非破壊検査や医療画像を想定し、今後は高純度基板の活用も含めて単一光子計数による高感度化を検証する。[住友化学・法政大学の共同発表](https://www.sumitomo-chem.co.jp/news/detail/20261202.html) ／ [法政大学の実証資料](https://www.hosei.ac.jp/press/info/article-20261106134523/)
+- **発表日と段階** 12月3日、埼玉県の久喜工場でTGV（ガラス貫通電極）を備えたガラスコア基板の量産ラインを新設すると発表。2026〜2028年度に430億円を投資し、2027年に改築工事を開始、2028年内の設備稼働と2030年度の量産開始を目指す。[大日本印刷の発表](https://www.dnp.co.jp/news/detail/20178844_1587.html)
+- **工程と用途** 先端パッケージ基板のコア材。ガラスの平坦性と寸法安定性を生かし、複数のチップレットを載せる大型基板の反りを抑える。既存のパイロットラインに量産用の設備を加える計画。[大日本印刷の発表](https://www.dnp.co.jp/news/detail/20178844_1587.html)
 
-### ニデックと東洋紡、先端パッケージの装置・材料を展示へ
+### マクセル、京都で半導体工程用テープの生産能力を約2倍に
 
-- **発表日と段階** 両グループは12月2日、12月9〜11日に東京ビッグサイトで開かれるSEMICON Japanでの展示内容を発表した。
-- **装置** ニデックグループは大型パネル・300mmウエハー向け搬送ロボット、2D・3D画像検査、次世代パッケージ向け電気検査、常温接合技術などを紹介する。[ニデックアドバンステクノロジーの公式発表](https://www.nidec.com/jp/nidec-advancetechnology/news/2026/products/261202_semiconjapan_onenidec_2026/)
-- **材料** 東洋紡グループはシリコンやガラスに近い熱膨張特性で大型パッケージの反りを抑えるポリイミドフィルムや、微細配線形成向けのドライフィルムレジスト用基材候補を紹介する。[東洋紡グループの公式発表](https://www.toyobo-mc.jp/news/press_release-261202/)
-
-### 堀場エステック、成膜・エッチング用ガス流量制御装置を発売
-
-- **報道日・発表日と段階** EDN Japanが12月2日に報道。堀場エステックは12月1日に「DF-100」を発表・発売した。
-- **概要と業界への影響** プロセスガスを複数の流路に分配し、比率を0.2〜100％の範囲で制御する。装置仕様上の流量比率の繰り返し性は±0.05％で、切り替えは1秒以内。成膜の膜厚やエッチングの加工深さをウエハー面内でそろえる用途に向ける。[HORIBAの公式発表](https://www.horiba.com/jpn/semiconductor/news/detail/news/12/2026/20261201-df-100/) ／ [EDN Japanの報道](https://edn.itmedia.co.jp/edn/articles/2612/02/news048.html)
+- **発表日・報道日と段階** 12月3日にマクセルが発表し、同日MONOistが報道。京都府大山崎町の京都事業所で設備を増強し、2027年4月下旬に一部稼働、5月に全面稼働を予定する。能力は2026年11月比で約2倍になる見込み。[マクセルの適時開示資料（転載PDF）](https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261203591318/140120261203591318.pdf) ／ [MONOistの報道](https://monoist.itmedia.co.jp/mn/articles/2612/03/news069.html)
+- **工程と用途** ウエハーを薄く削るバックグラインド工程と、チップを切り分けるダイシング工程に使うテープが対象。ロジック・メモリーや先端パッケージ向けの需要増に対応する。[マクセルの適時開示資料（転載PDF）](https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261203591318/140120261203591318.pdf)
 
 ## 海外の半導体メーカーの動き
 
-### サムスン電子、HBM拠点となる平沢P5で24時間の建設作業と報道
+### Ayar LabsとMediaTek、TSMCの実装基盤で光エンジンの設計を完了
 
-- **取材日・報道日と段階** 韓国経済新聞が11月30日の現地取材をもとに、12月2日に建設状況を報道。韓国・京畿道の平沢P5では3交代で24時間の工事が進み、1日約2万5,000人が投入されているという。
-- **業界への影響** サムスン電子が2月に示した計画では、P5は2028年から本格稼働し、AI向け高帯域幅メモリー（HBM）の主要生産拠点となる。24時間工事と人員規模は現地報道による。[韓国経済新聞の現地報道](https://www.hankyung.com/article/202612025319i) ／ [サムスン電子のHBM生産計画](https://www.samsung.com/sec/business/insights/news/news_260223_06/)
+- **発表日・報道日と段階** 共同発表本文は米国・台湾発の12月2日付。台湾のTaiwan Newsが12月3日18時10分（日本時間19時10分）付で報道。設計データを製造工程へ渡すテープアウトを完了し、次は顧客評価用の初回チップを目指す。[Ayar Labsの共同発表](https://ayarlabs.com/news/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform/) ／ [MediaTekの共同発表](https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform) ／ [Taiwan Newsの報道](https://www.taiwannews.com.tw/news/6484339)
+- **工程と用途** TSMCのCOUPE基盤で電子回路と光回路をハイブリッド接合する。AIデータセンターで演算チップやスイッチをつなぐ光接続向けで、光部品を同一パッケージ内に置くCPOと近傍に置くNPOを想定し、波長当たり200Gbpsの設計も含む。[MediaTekの共同発表](https://www.mediatek.com/press-room/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform)
 
-### Marvell、Lumentum買収の登録届出書を米SECに提出
+## 政策・供給網
 
-- **提出日と段階** 米東部時間12月1日16時17分（日本時間12月2日06時17分）にSECがForm S-4を受理。全株式対価による買収契約は11月1日付で、今回は買収手続きの進展。
-- **概要と業界への影響** 対象事業にはレーザー、光トランシーバー、光回線スイッチ、化合物半導体の製造が含まれる。買収はAIデータセンターの光接続向けに、Marvellの半導体事業へ光部品と製造技術を加える計画。[SECの提出記録](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/0001104659-26-133358-index.htm) ／ [Marvellの取引に関する開示](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
+### NVIDIAのジェンスン・フアンCEO、米上院でAI半導体の輸出管理について証言
 
-## 市場・政策
-
-- **WSTSの秋季予測** EE Times Japanが12月2日に報道。WSTSは12月1日に、2026年の世界半導体売上高を約1.8兆ドル、2027年を約2.6兆ドル（前年比44.1％増）と予測した。2026年の上方修正にはAI向けメモリー需要と平均販売価格上昇が寄与し、2027年もメモリーとロジックが成長をけん引する見通し。[WSTSの予測](https://www.wsts.org/76/Global-Semiconductor-Market-More-Than-Doubles-to-18T-in-2026-Projected-to-Reach-26T-in-2027) ／ [EE Times Japanの報道](https://eetimes.itmedia.co.jp/ee/articles/2612/02/news049.html)
-- **NVIDIAの対中輸出管理を巡る米議会調査** 米下院の委員会は米東部時間12月1日にジェンスン・フアンCEOから非公開で聴取。下院外交委員会の民主党筆頭委員は、フアン氏が一部チップの中国への迂回を認めたと声明で説明した。APは米東部時間12月2日（日本時間3日）に調査の続報を配信した。輸出管理手続きや許可の経緯は調査中。[米下院外交委員会の民主党側声明](https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/) ／ [APの続報](https://apnews.com/article/8772e75cc4e79ade3701c82ce4a9f697)
+- **実施日と段階** 米東部時間12月3日10時（日本時間12月4日0時）に上院銀行委員会の公聴会が開かれた。同委員会は書面証言を公開した。[米上院銀行委員会の公聴会資料](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls) ／ [書面証言（PDF）](https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf)
+- **論点** Axiosによると、議員はAI半導体が流通網を通じて中国に迂回する可能性と、NVIDIAが販売先をどう把握していたかを質問した。フアン氏は書面で社内の輸出管理体制を強化する方針を示した。[Axiosの報道](https://www.axios.com/2026/12/03/elizabeth-warren-nvidia-jensen-huang-senate-banking) ／ [書面証言（PDF）](https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf)
 
 ## 国内重点
 
 ### SCREENホールディングス
 
-対象期間内に新規の半導体関連発表を確認できなかった。公式ページの直接取得ができなかったため、グループと半導体製造装置事業の日英の公式検索索引を確認した。[グループニュース](https://www.screen.co.jp/news/2026) ／ [SCREENセミコンダクターソリューションズ](https://www.screen.co.jp/spe/)
+- 対象期間内の新規の半導体関連情報は確認できなかった。公式一覧を直接取得できなかったため、グループニュースとIRニュースの検索索引を確認した。[グループニュース](https://www.screen.co.jp/news/2026) ／ [IRニュース](https://www.screen.co.jp/ir/news/2026)
 
 ### 川崎重工業
 
-対象期間内にウエハー搬送や半導体工場の自動化に関する新規情報を確認できなかった。[プレスリリース一覧](https://www.khi.co.jp/pressrelease/) ／ [産業用ロボットのニュース一覧](https://www.khi.co.jp/news/robot/index.html)
+- 対象期間内に、半導体向けウエハー搬送や工場自動化の新規情報は確認できなかった。12月3日付の公式発表はCDP気候変動調査の評価に関するものだった。[12月3日付の公式発表](https://www.khi.co.jp/news/detail/20261203_b1.html) ／ [カワサキロボティクスのニュース](https://kawasakirobotics.com/jp/news/)
 
 ### 東京エレクトロン
 
-12月2日にSEMICON Japanの登壇予定を公表。12月9〜11日に東京ビッグサイトで開催され、持続可能な半導体製造、先端デバイス・プロセス、計測・検査、先端露光などのセッションに同社関係者が参加予定。対象期間内の新装置、材料協業、能力増強の発表は確認できなかった。[SEMICON Japanの公式案内](https://www.tel.co.jp/news/event/2026/20261202_001.html)
+- 対象期間内の関連情報として、12月3日付のSemiMap報道を確認した。買い手のASE Technology Holdingは12月2日19時04分（台湾時間、日本時間20時04分）付の開示で、子会社の日月光半導体製造が6月25日〜12月2日に東京エレクトロンから生産・操業用の装置を税抜き約10億637万台湾ドル取得したと公表した。装置の機種、工程、導入拠点は開示されていない。[ASEの取引所開示（転載）](https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_07EC751A-1620-462D-8CF4-D12DF84E5922.djhtm) ／ [SemiMapの12月3日付記事](https://semimap.ai/site/semiconductor-news-db/2026-12-03-ase-tokyo-electron-equipment-1-01b-twd/)
+- 東京エレクトロン自身による製造装置・プロセス技術、材料協業、設備投資や能力増強の新規発表は調査時点で確認できなかった。[東京エレクトロンのニュースルーム](https://www.tel.co.jp/news/)
 
-## 調査上の注記
+## 調査範囲
 
-対象は日本時間の12月2日と3日早朝の公開情報。現地日付で公表された案件は、時刻を確認できた場合に日本時間を併記した。対象期間前の発表や実施は、期間内の続報の背景として日付を明記した。
+12月4日は日本時間の早朝までに確認できた公開情報を掲載。海外資料の現地日付は明示し、時刻が確認できたものは日本時間を併記した。
