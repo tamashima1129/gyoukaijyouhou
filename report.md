@@ -1,60 +1,64 @@
 # 半導体業界 公開情報ダイジェスト
 
-- 対象期間: 2026年12月10日〜12月11日（日本時間）
-- 作成日: 2026年12月11日
-- 調査時点: 12月11日 08:30ごろ（日本時間）
+- 対象期間: 2026年12月11日〜12月12日（日本時間）
+- 作成日: 2026年12月12日
+- 調査時点: 12月12日 05:00ごろ（日本時間）
 - 国内重点: SCREENホールディングス、川崎重工業、東京エレクトロン
 
 ## エグゼクティブサマリー
 
-Rapidusは600mm角の再配線パネルを使い、ロジックと広帯域メモリ（HBM）を搭載した試作品を披露した。インドでは、荏原製作所とタタが半導体工場向け装置の供給を検討する基本合意を公表し、CUMIとInfineonは200mm炭化ケイ素（SiC）基板工場の計画を発表した。SK hynixについては、マレーシアで汎用メモリの後工程拠点を設ける計画が報じられた。
+Micronは先進運転支援などに向けた車載用LPDDR6の評価サンプルを出荷した。台湾ではNexstromが2次元半導体材料の成膜装置を工業技術研究院に設置したと公表し、後工程受託のSPILはアドバンテスト台湾法人から設備を取得した。日本では、SEMICON Japanで披露された東洋紡エムシーの配線・絶縁材料と、東レエンジMIの高速ウエハー検査装置の詳細が報じられた。
 
 ## 国内の半導体メーカーの動き
 
-### Rapidus、600mm角パネルでロジック2個とHBM8個を実装
+### ルネサス、GaNなどの米国特許6件を根拠にNavitasへ反訴
 
-- **12月9日披露・10日報道／先端パッケージ試作** SEMICON Japanの講演で、600mm角の再配線層（RDL）インターポーザーパネルを用いた試作品を初披露した。パッケージ1個は50×52mmで、ロジックチップ2個とHBM8個を搭載する。同社によると、パネル1枚から121個を形成できた。前年に公開したパネル単体から、チップを実装した段階へ進んだ。 [EE Times Japanの現地報道](https://eetimes.itmedia.co.jp/ee/articles/2612/10/news055.html)・[SEMIの講演日程](https://www.semiconjapan.org/sites/semiconjapan.org/files/2026-11/Seminar-Schedule_261117.pdf#page=1)
-
-### ローム、オンデバイスAIマイコンの評価キットを発表
-
-- **12月10日発表・11月販売開始** マイコン「ML63Q2557」を搭載する評価ボードに加速度センサーと異常検知プログラムを組み合わせた。産業機器や家電向けに、機器側で正常状態を学習し、振動の異常度をリアルタイムで確認できる。 [ロームの発表](https://www.rohm.co.jp/news-detail?defaultGroupId=false&news-title=2026-12-10_news_solist-ai)
+- **12月11日国内発表・米国時間10日提起／係争中。** ルネサスとTransphorm側は、GaN関連5件とパワーモジュール関連1件の特許に基づき、Navitasの一部GaN製品やSiCパワーモジュールの製造・販売・輸入などの差し止めを求めた。裁判所で審理中で、侵害の有無は確定していない。 [ルネサスの発表](https://www.renesas.com/ja/about/newsroom/renesas-files-counterclaims-against-navitas-protect-foundational-innovations-gan-and-advanced-power)
 
 ## 国内の製造装置・材料の動き
 
-### 荏原製作所とタタ、インドの半導体工場向け装置供給を検討
+### アドバンテスト台湾法人からSPILが設備を取得
 
-- **12月9日締結・10日発表／基本合意** 荏原製作所とTata Electronicsは、グジャラート州ドレラの半導体工場を念頭に、化学機械研磨（CMP）装置とドライ真空ポンプなどの供給、現地の技術・保守支援体制を検討する。 [荏原製作所の発表](https://www.ebara.com/global-en/newsroom/2026/20261210-02/)
+- **12月10〜11日取得・11日開示。** 台湾の後工程受託会社SPILは、アドバンテストの台湾法人から営業用機器設備3ロットを約17.83億台湾ドルで取得した。親会社ASE Technology Holdingの開示によると、用途は事業用で、装置の型式や導入ラインは公表されていない。 [ASEの開示（宏遠証券転載）](https://just.honsec.com.tw/z/zf/zfz/zfz_7D8CB9DB-9B72-405F-BB46-96B0E12D4619.djhtm)・[MoneyDJの開示転載](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5ab58d4d-ee5c-47b9-98fe-1dc58787b93a)
 
-### ニコン、600mm角ガラス基板の露光サンプルを展示
+### 東洋紡エムシー、248nm露光対応フィルムと絶縁材料を展示
 
-- **12月10日報道／先端パッケージ向け露光評価** SEMICON Japanで、マスクレスのデジタル露光装置「DSP」シリーズで微細パターンを形成した600mm角ガラス基板を展示した。TECH+によると、重ね合わせ精度は評価でX方向0.23µm、Y方向0.18µmを記録。横須賀製作所では顧客が基板やレジストを用いて露光を評価できる。 [ニコンの出展案内](https://www.business.nikon.com/ja/events/semicon-japan-2026-2612/)・[TECH+の現地報道](https://news.mynavi.jp/techplus/article/20261210-5520878/)
+- **12月9〜11日展示・11日報道／開発品。** SEMICON Japanで、波長248nmのKrF露光に対応するポリ乳酸（PLA）フィルムを披露した。パネルレベルパッケージの微細配線形成に用いるドライフィルムレジストのベース材を想定する。同時に展示した有機溶剤可溶型PPEワニスは、半導体の絶縁材や高周波基板向けで、MONOistによると量産は2029年以降を予定する。 [東洋紡エムシーの出展発表（12月2日）](https://www.toyobo-mc.jp/news/press_release-261202/)・[MONOistの現地報道](https://monoist.itmedia.co.jp/mn/articles/2612/11/news024.html)
 
-### ディスコ、300mm SiCウエハー向けの研磨・スライス装置を展示
+### 東レエンジMI、接合ウエハーを近赤外線で高速検査
 
-- **12月3日開発発表・10日展示報道** 300mm対応のポリッシャー「DAP8161」と、SiCインゴットのスライスに使うレーザーソー「DKL7460」をSEMICON Japanで披露した。大口径化により、先端パッケージ用放熱基板など大きな部材の加工効率向上を狙う。 [ディスコの発表](https://www.disco.co.jp/jp/news/corp/20261203.html)・[TECH+の現地報道](https://news.mynavi.jp/techplus/article/20261210-5521335/)
+- **12月1日販売発表・11日報道。** 「INSPECTRA IR-X」は、シリコン内部の欠陥を非破壊で検査し、従来機に比べて検査速度を2倍以上に高めた。EE Times Japanによると、MEMSやハイブリッド接合デバイスなどの量産ラインで、出荷前の全数検査に使うことを想定する。 [東レエンジニアリングの発表](https://www.toray-eng.co.jp/news/2026/20261201.html)・[EE Times Japanの報道](https://eetimes.itmedia.co.jp/ee/articles/2612/11/news033.html)
 
-## 海外の半導体メーカー・材料の動き
+## 海外の半導体メーカーの動き
 
-### CUMIとInfineon、インドで200mm SiC基板工場を計画
+### Micron、車載用LPDDR6の評価サンプルを出荷
 
-- **12月10日契約・発表／補助金申請段階** CUMIが工場を建設・運営し、Infineonは結晶成長とウエハー分離の技術を提供して主要顧客にもなる。CUMIの開示によると、設備投資は5年間で約1億4,100万米ドルを見込む。電気自動車や電力設備向けのパワー半導体用基板を想定し、事業化にはインドの中央・州政府の支援承認などが必要となる。 [Infineonの発表](https://www.infineon.com/press-release/2026/infpr202612-040)・[CUMIの取引所向け開示（転載PDF）](https://assets.stockscans.in/docs/ef38ambxe77dc7fzdgq4tod4/Carborundum_Universal_Ltd_2026_12_10_Announcement.pdf)
+- **12月11日11:01発表（米東部時間10日21:01）／顧客評価段階。** 1γ世代で製造した車載用DRAMの評価サンプルを一部の協業先に出荷した。先進運転支援システムや車載インフォテインメントを想定する。同社の15パッケージ構成での試算では、実効メモリー帯域はLPDDR5Xの約1.15TB/sから約2.05TB/sに増える。 [Micronの発表](https://micron.gcs-web.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai)
 
-### SK hynix、マレーシアに汎用メモリの後工程拠点を計画と報道
+### SK hynix、DITと約479億ウォンの装置供給契約
 
-- **12月10日報道／候補地などを検討中** 聯合ニュースは、SK hynixが汎用メモリのパッケージング・検査拠点をマレーシアに設ける方針を取締役会で決めたと報道した。同社関係者は後工程の運用効率向上と供給網の柔軟化が目的と説明した。具体的な立地、投資額、着工時期は検討中と報じられた。 [聯合ニュース](https://www.yna.co.kr/amp/view/AKR20261210187800003)・[毎日経済](https://www.mk.co.kr/cn/business/12231337)
+- **12月10日契約・11日開示。** 韓国の装置メーカーDITが、SK hynixと478億8,000万ウォンの半導体製造装置供給契約を結んだ。契約期限は2028年1月26日。開示を転載した資料では、対象装置の型式や導入工程は確認できなかった。 [DITの開示データ（AWAKEPLUS転載）](https://www.awakeplus.co.kr/data/view/20261211900295)・[Edailyの報道](https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02505926645677536)
 
-## 海外の製造装置・加工技術の動き
+## 海外の製造装置・材料の動き
 
-### TRUMPF、合成ダイヤモンドの導電加工と光部品の自動加工を紹介
+### Nexstrom、台湾ITRIに2次元材料の成膜装置を設置
 
-- **12月10日発表・11日報道／先端実装向け技術を実演** Iplasが供給する合成ダイヤモンドに超短パルスレーザーで導電経路を形成し、LEDの点灯を実演した。放熱と信号伝送を兼ねるインターポーザーへの応用を目指し、シリコンとの接合などを検討中。同社は光電融合（CPO）向けガラス部品の切断・研磨などを自動化する加工技術も公開した。 [TRUMPFのダイヤモンド加工発表](https://www.trumpf.com/en_CA/newsroom/global-press-releases/press-release-detail-page/release/semicon-japan-trumpf-paves-the-way-for-diamonds-in-the-chip-industry-10505/)・[TRUMPFのCPO加工発表](https://www.trumpf.com/en_US/newsroom/global-press-releases/press-release-detail-page/release/faster-data-transmission-in-ai-data-centers-trumpf-enables-mass-production-of-co-packaged-optics-10527/)・[TECH+の現地報道](https://news.mynavi.jp/techplus/article/20261211-5526168/)
+- **11月初期稼働・12月11日発表／工程評価段階。** Nexstromは台湾・新竹の工業技術研究院（ITRI）に、2次元半導体材料向けのコールドウォール化学気相成長（CVD）装置を設置した。標準的な300mmファウンドリーラインへの組み込みを想定し、複数年の協業で装置調整と製造工程の適格性評価を進める。 [Nexstromの発表](https://www.prnewswire.com/apac/news-releases/nexstrom-expands-into-taiwan-partnering-with-itri-to-deploy-2d-semiconductor-technology-towards-foundry-adoption-302962553.html)
+
+### Doosan、タイでAI機器向け基板材料工場を起工
+
+- **12月11日起工・同日報道／建設段階。** サムットプラカーン県のアラヤ工業団地で、高速信号を扱うAIサーバーやネットワーク機器向けの銅張積層板（CCL）工場を起工した。既公表の投資額は約1,800億ウォン。BusinessKoreaによると、2028年第1四半期に試験生産、第2四半期に量産を始める計画。 [BusinessKoreaの起工報道](https://www.businesskorea.co.kr/news/articleView.html?idxno=283543)・[THE ELECの報道](https://www.thelec.kr/news/articleView.html?idxno=66725)
+
+### Lam Research、UCバークレーとの半導体製造研究を拡充
+
+- **12月11日発表（米東部時間10日16:15）／共同研究計画。** 米カリフォルニア大学バークレー校との協業を広げ、寄付や現物支援を通じて5年間で2,500万米ドル超を拠出する意向を示した。先端パッケージング、フォトニクス、工場のデジタルツインなどの共同研究と人材育成を支援する。 [Lam Researchの発表](https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html)
 
 ## 国内重点
 
-- **SCREENホールディングス｜対象期間に関連報道あり。** 300mmウエハーを200℃以下で直接接合した実証をEE Times Japanが12月10日に報道した。一次発表は12月9日。11月25日付の出展案内には12月10日の洗浄技術と11日のウェットプロセスの講演が掲載されている。対象期間内の新規技術発表は確認できなかった。公式サイトは検索索引も参照した。 [EE Times Japan](https://eetimes.itmedia.co.jp/ee/spv/2612/09/news075.html)・[NEDOとRaaSの発表](https://www.nedo.go.jp/news/press/AA5_101985.html)・[SCREENの出展案内](https://www.screen.co.jp/spe/information/spe261125)
-- **川崎重工業｜新規発表は確認できず。** SEMICON Japanの出展者案内には、会期中のウエハー搬送ロボットと半導体工程の自動化ソリューションが掲載されている。出展内容は主催者ページの検索索引で確認した。 [川崎重工業の産業用ロボットニュース](https://www.khi.co.jp/news/robot/)・[SEMIの出展者案内](https://expo.semi.org/japan2026/Public/eBooth.aspx?BoothID=670534&FromPage=Exhibitors.aspx&IndexInList=753&ListByBooth=true&Nav=False&ParentBoothID=)
-- **東京エレクトロン｜新規発表は確認できず。** 12月2日付の出展関連案内で、12月10日の先端デバイス・プロセス、11日の計測・検査および先端リソグラフィのセッションへの参加予定を確認した。製造装置の新製品、材料協業、能力増強に関する期間内の公表は確認できなかった。 [東京エレクトロンのイベント案内](https://www.tel.co.jp/news/event/2026/20261202_001.html)・[同社ニュースルーム](https://www.tel.co.jp/news/)
+- **SCREENホールディングス｜期間内の新規発表は確認できず。** SCREENセミコンダクターソリューションズの11月25日付出展案内でSEMICON Japan最終日（12月11日）のウェットプロセス講演を確認した。300mmウエハーの低温直接接合実証は12月9日公表。 [SCREENの出展案内（英語）](https://www.screen.co.jp/spe/en/information/spe261125)・[NEDOとRaaSの発表](https://www.nedo.go.jp/news/press/AA5_101985.html)
+- **川崎重工業｜期間内の新規発表は確認できず。** 12月11日までのSEMICON Japanの出展案内にウエハー搬送ロボットと半導体工程の自動化ソリューションを確認した。新機種や新規導入の発表は確認できなかった。 [川崎重工業の産業用ロボットニュース](https://www.khi.co.jp/news/robot/index.html)・[SEMIの出展者案内](https://expo.semi.org/japan2026/Public/eBooth.aspx?BoothID=670534&FromPage=Exhibitors.aspx&IndexInList=753&ListByBooth=true&Nav=False&ParentBoothID=)
+- **東京エレクトロン｜期間内の新規発表は確認できず。** 12月2日付の案内に、12月11日の計測・検査、先端リソグラフィのセッションへの参加が掲載されていた。装置・プロセスの新技術、材料協業、設備投資や能力増強の新規公表は確認できなかった。 [東京エレクトロンの出展案内](https://www.tel.co.jp/news/event/2026/20261202_001.html)・[同社ニュースルーム](https://www.tel.co.jp/news/)
 
 ## 日付と情報の扱い
 
-12月11日は日本時間08:30ごろまでの確認。掲載した新規の発表・報道は主に12月10日付。期間前の発表や実施日は、対象期間に確認した報道や展示と併記した。SK hynixの計画は報道各社が伝えた会社関係者のコメントに基づく。
+12月12日は日本時間05:00ごろまでの調査で、同日付の重要な新規発表・報道は確認できなかった。米国発表は公表時刻を日本時間に換算した。DITの開示とASEの開示は転載で照合した。
