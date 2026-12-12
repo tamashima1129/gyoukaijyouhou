@@ -1,64 +1,53 @@
 # 半導体業界 公開情報ダイジェスト
 
-- 対象期間: 2026年12月11日〜12月12日（日本時間）
-- 作成日: 2026年12月12日
-- 調査時点: 12月12日 05:00ごろ（日本時間）
+- 対象期間: 2026年12月12日〜12月13日（日本時間）
+- 作成日: 2026年12月13日
+- 調査時点: 12月13日 05:02ごろ（日本時間）
 - 国内重点: SCREENホールディングス、川崎重工業、東京エレクトロン
 
 ## エグゼクティブサマリー
 
-Micronは先進運転支援などに向けた車載用LPDDR6の評価サンプルを出荷した。台湾ではNexstromが2次元半導体材料の成膜装置を工業技術研究院に設置したと公表し、後工程受託のSPILはアドバンテスト台湾法人から設備を取得した。日本では、SEMICON Japanで披露された東洋紡エムシーの配線・絶縁材料と、東レエンジMIの高速ウエハー検査装置の詳細が報じられた。
+12日付の報道では、キヤノンのArFドライ露光装置と富士フイルムの先端実装向け絶縁材料が取り上げられた。いずれもSEMICON Japanでの展示に関する続報。海外では、SK hynixのマレーシア後工程拠点の検討と、Volkswagenの車載SoC共同開発計画を扱った。週末の新規発表は少なく、13日早朝までに掲載に足る新規案件は確認できなかった。
 
 ## 国内の半導体メーカーの動き
 
-### ルネサス、GaNなどの米国特許6件を根拠にNavitasへ反訴
+### Rapidus、600mm角パネルを使ったチップレット試作の続報
 
-- **12月11日国内発表・米国時間10日提起／係争中。** ルネサスとTransphorm側は、GaN関連5件とパワーモジュール関連1件の特許に基づき、Navitasの一部GaN製品やSiCパワーモジュールの製造・販売・輸入などの差し止めを求めた。裁判所で審理中で、侵害の有無は確定していない。 [ルネサスの発表](https://www.renesas.com/ja/about/newsroom/renesas-files-counterclaims-against-navitas-protect-foundational-innovations-gan-and-advanced-power)
+- **12月9日披露・10日初報・12日続報／試作。** SEMICON Japanで、600mm角の再配線層（RDL）インターポーザーパネルを使ったチップレット試作を披露した。12日付の読売新聞は、メモリーとロジックを組み合わせた構成を報じた。大型パネルを使う先端パッケージングの開発例で、量産日程の新規発表は確認できなかった。 [EE Times Japanの現地報道](https://eetimes.itmedia.co.jp/ee/articles/2612/10/news055.html)・[読売新聞の報道（ライブドアニュース転載）](https://news.livedoor.com/article/detail/33044425/)
 
 ## 国内の製造装置・材料の動き
 
-### アドバンテスト台湾法人からSPILが設備を取得
+### キヤノン、24年ぶりに市場投入するArFドライ露光装置を展示
 
-- **12月10〜11日取得・11日開示。** 台湾の後工程受託会社SPILは、アドバンテストの台湾法人から営業用機器設備3ロットを約17.83億台湾ドルで取得した。親会社ASE Technology Holdingの開示によると、用途は事業用で、装置の型式や導入ラインは公表されていない。 [ASEの開示（宏遠証券転載）](https://just.honsec.com.tw/z/zf/zfz/zfz_7D8CB9DB-9B72-405F-BB46-96B0E12D4619.djhtm)・[MoneyDJの開示転載](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5ab58d4d-ee5c-47b9-98fe-1dc58787b93a)
+- **11月24日発表・12月9〜11日展示・12日報道。** 前工程用スキャナー「FPA-6300AS6」は、193nmの光源と開口数0.93の投影レンズを採用し、メモリーに加えてパワー半導体やセンサーの微細加工を想定する。キヤノンは11月の発表で12月上旬の受注開始を案内した。12日付の読売新聞は会場での模型展示を報じた。 [キヤノンの発表](https://global.canon/ja/news/2026/20261124-2.html)・[読売新聞の報道（ライブドアニュース転載）](https://news.livedoor.com/article/detail/33044425/)
 
-### 東洋紡エムシー、248nm露光対応フィルムと絶縁材料を展示
+### 富士フイルム、大型パッケージ向けのフィルム型絶縁材料を展示
 
-- **12月9〜11日展示・11日報道／開発品。** SEMICON Japanで、波長248nmのKrF露光に対応するポリ乳酸（PLA）フィルムを披露した。パネルレベルパッケージの微細配線形成に用いるドライフィルムレジストのベース材を想定する。同時に展示した有機溶剤可溶型PPEワニスは、半導体の絶縁材や高周波基板向けで、MONOistによると量産は2029年以降を予定する。 [東洋紡エムシーの出展発表（12月2日）](https://www.toyobo-mc.jp/news/press_release-261202/)・[MONOistの現地報道](https://monoist.itmedia.co.jp/mn/articles/2612/11/news024.html)
+- **12月3日試作開始を公表・9〜11日展示・12日報道／サンプル試作。** 「ZEMATES」のフィルム型感光性ポリイミドは、先端パッケージの再配線層向け。均一な膜厚のフィルムを貼り合わせることで、大面積でも膜厚と平坦性を確保しやすくする。静岡県富士宮市の工場で量産機を活用して試作し、顧客評価を進める。設備は需要に応じて段階的に増強する計画。 [富士フイルムの試作発表](https://www.fujifilm.com/jp/ja/news/list/14262)・[出展内容](https://www.fujifilm.com/em-global/ja/special/semicon-japan-2026)・[読売新聞の報道（ライブドアニュース転載）](https://news.livedoor.com/article/detail/33044425/)
 
-### 東レエンジMI、接合ウエハーを近赤外線で高速検査
+## 海外の半導体メーカーと車載半導体の動き
 
-- **12月1日販売発表・11日報道。** 「INSPECTRA IR-X」は、シリコン内部の欠陥を非破壊で検査し、従来機に比べて検査速度を2倍以上に高めた。EE Times Japanによると、MEMSやハイブリッド接合デバイスなどの量産ラインで、出荷前の全数検査に使うことを想定する。 [東レエンジニアリングの発表](https://www.toray-eng.co.jp/news/2026/20261201.html)・[EE Times Japanの報道](https://eetimes.itmedia.co.jp/ee/articles/2612/11/news033.html)
+### SK hynix、マレーシアのメモリー後工程拠点を検討
 
-## 海外の半導体メーカーの動き
+- **12月10日会社コメント・12日日本時間に続報／検討段階。** Nikkei Asiaはマレーシアでの工場計画を報道。ロイターに対して会社は、現地で後工程拠点を検討中と説明しており、候補地は未決定で投資額・規模は公表していない。韓国のThe Elecは業界関係者の話として、汎用メモリーの封止・テスト・モジュール組立を担い、2028年の稼働を目指すと報じた。中国に集中してきた海外後工程の分散につながる案件。 [Nikkei Asiaの続報（記事冒頭）](https://situation.mto.sh/read/67231138)・[在マレーシア韓国大使館による報道整理](https://www.mofa.go.kr/my-ko/brd/m_1924/view.do?seq=1348383)
 
-### Micron、車載用LPDDR6の評価サンプルを出荷
+### Volkswagen、ドレスデンで車載SoCを共同開発する計画
 
-- **12月11日11:01発表（米東部時間10日21:01）／顧客評価段階。** 1γ世代で製造した車載用DRAMの評価サンプルを一部の協業先に出荷した。先進運転支援システムや車載インフォテインメントを想定する。同社の15パッケージ構成での試算では、実効メモリー帯域はLPDDR5Xの約1.15TB/sから約2.05TB/sに増える。 [Micronの発表](https://micron.gcs-web.com/news-releases/news-release-details/micron-first-ship-automotive-grade-lpddr6-accelerating-ai)
+- **12月11日ドイツ現地発表・12日国内報道／開発計画。** 次世代車向けSoC群「Lambda 51°」を技術パートナーと共同開発する。先進運転支援、車載情報機器、通信、AI向けの回路を複数車種で再利用する構想。ドレスデンの既存拠点で研究開発を行い、製造は外部に委託する方針。初搭載車は2030年代前半が目標。 [Volkswagenの発表](https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911)・[Motor Fanの報道](https://motor-fan.jp/article/1703034/)
 
-### SK hynix、DITと約479億ウォンの装置供給契約
+## 装置市場
 
-- **12月10日契約・11日開示。** 韓国の装置メーカーDITが、SK hynixと478億8,000万ウォンの半導体製造装置供給契約を結んだ。契約期限は2028年1月26日。開示を転載した資料では、対象装置の型式や導入工程は確認できなかった。 [DITの開示データ（AWAKEPLUS転載）](https://www.awakeplus.co.kr/data/view/20261211900295)・[Edailyの報道](https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02505926645677536)
+### SEMI、2028年の世界装置販売額を2,790億ドルと予測
 
-## 海外の製造装置・材料の動き
-
-### Nexstrom、台湾ITRIに2次元材料の成膜装置を設置
-
-- **11月初期稼働・12月11日発表／工程評価段階。** Nexstromは台湾・新竹の工業技術研究院（ITRI）に、2次元半導体材料向けのコールドウォール化学気相成長（CVD）装置を設置した。標準的な300mmファウンドリーラインへの組み込みを想定し、複数年の協業で装置調整と製造工程の適格性評価を進める。 [Nexstromの発表](https://www.prnewswire.com/apac/news-releases/nexstrom-expands-into-taiwan-partnering-with-itri-to-deploy-2d-semiconductor-technology-towards-foundry-adoption-302962553.html)
-
-### Doosan、タイでAI機器向け基板材料工場を起工
-
-- **12月11日起工・同日報道／建設段階。** サムットプラカーン県のアラヤ工業団地で、高速信号を扱うAIサーバーやネットワーク機器向けの銅張積層板（CCL）工場を起工した。既公表の投資額は約1,800億ウォン。BusinessKoreaによると、2028年第1四半期に試験生産、第2四半期に量産を始める計画。 [BusinessKoreaの起工報道](https://www.businesskorea.co.kr/news/articleView.html?idxno=283543)・[THE ELECの報道](https://www.thelec.kr/news/articleView.html?idxno=66725)
-
-### Lam Research、UCバークレーとの半導体製造研究を拡充
-
-- **12月11日発表（米東部時間10日16:15）／共同研究計画。** 米カリフォルニア大学バークレー校との協業を広げ、寄付や現物支援を通じて5年間で2,500万米ドル超を拠出する意向を示した。先端パッケージング、フォトニクス、工場のデジタルツインなどの共同研究と人材育成を支援する。 [Lam Researchの発表](https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html)
+- **12月9日発表・12日報道／市場予測。** 2026年の世界販売額を前年比35.1%増の1,820億ドル、2028年を2,790億ドルと見込む。先端ロジック・DRAM向けの前工程投資に加え、AI用デバイスのテスト・組立装置が伸びるとみている。 [SEMIの発表](https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports)・[EE Times Japanの週報](https://eetimes.itmedia.co.jp/ee/articles/2612/12/news010.html)
 
 ## 国内重点
 
-- **SCREENホールディングス｜期間内の新規発表は確認できず。** SCREENセミコンダクターソリューションズの11月25日付出展案内でSEMICON Japan最終日（12月11日）のウェットプロセス講演を確認した。300mmウエハーの低温直接接合実証は12月9日公表。 [SCREENの出展案内（英語）](https://www.screen.co.jp/spe/en/information/spe261125)・[NEDOとRaaSの発表](https://www.nedo.go.jp/news/press/AA5_101985.html)
-- **川崎重工業｜期間内の新規発表は確認できず。** 12月11日までのSEMICON Japanの出展案内にウエハー搬送ロボットと半導体工程の自動化ソリューションを確認した。新機種や新規導入の発表は確認できなかった。 [川崎重工業の産業用ロボットニュース](https://www.khi.co.jp/news/robot/index.html)・[SEMIの出展者案内](https://expo.semi.org/japan2026/Public/eBooth.aspx?BoothID=670534&FromPage=Exhibitors.aspx&IndexInList=753&ListByBooth=true&Nav=False&ParentBoothID=)
-- **東京エレクトロン｜期間内の新規発表は確認できず。** 12月2日付の案内に、12月11日の計測・検査、先端リソグラフィのセッションへの参加が掲載されていた。装置・プロセスの新技術、材料協業、設備投資や能力増強の新規公表は確認できなかった。 [東京エレクトロンの出展案内](https://www.tel.co.jp/news/event/2026/20261202_001.html)・[同社ニュースルーム](https://www.tel.co.jp/news/)
+- **SCREENホールディングス**　対象期間内の新規半導体関連情報は確認できず。公式サイトは検索索引も参照した。直近では、12月9日にNEDOと先端システム技術研究組合が、SCREENの300mmウエハー向け低温直接接合装置での実証結果を公表した。 [SCREENのニュース一覧](https://www.screen.co.jp/news/2026)・[NEDOの発表](https://www.nedo.go.jp/news/press/AA5_101985.html)
+- **川崎重工業**　対象期間内にウエハー搬送・半導体工場の自動化に関する新製品や新規導入の発表は確認できず。12月9〜11日のSEMICON Japanでは、ウエハー搬送ロボットと工程自動化の出展案内を確認した。 [川崎重工の産業用ロボットニュース](https://www.khi.co.jp/news/robot/index.html)・[SEMIの出展者情報](https://expo.semi.org/japan2026/Public/eBooth.aspx?BoothID=670534)
+- **東京エレクトロン**　対象期間内に製造装置・プロセス技術、材料協業、設備投資・能力増強に関する新規情報は確認できず。公式ニュースルームと12月2日付のSEMICON Japan講演案内を確認した。 [東京エレクトロンのニュースルーム](https://www.tel.co.jp/news/)・[講演案内](https://www.tel.co.jp/news/event/2026/20261202_001.html)
 
-## 日付と情報の扱い
+## 調査上の注記
 
-12月12日は日本時間05:00ごろまでの調査で、同日付の重要な新規発表・報道は確認できなかった。米国発表は公表時刻を日本時間に換算した。DITの開示とASEの開示は転載で照合した。
+- 対象期間は日本時間の2暦日。13日は早朝の調査時点まで。期間前の発表・実施は、期間内の報道の背景として日付を併記した。
+- 国内報道の入口として、ITmediaの半導体特集とEE Times Japan・EDN Japan・MONOistの記事一覧を確認した。 [ITmediaの半導体特集](https://www.itmedia.co.jp/keywords/semiconductor.html)・[EE Times Japan](https://eetimes.itmedia.co.jp/ee/subtop/archive/)・[EDN Japan](https://edn.itmedia.co.jp/edn/subtop/archive/)・[MONOist](https://monoist.itmedia.co.jp/mn/subtop/archive/)
