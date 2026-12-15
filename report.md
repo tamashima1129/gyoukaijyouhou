@@ -1,55 +1,61 @@
 # 半導体業界 公開情報ダイジェスト
 
-- 対象期間: 2026年12月14日〜12月15日（日本時間）
-- 作成日: 2026年12月15日
-- 調査時点: 12月15日 05:00ごろ（日本時間）
+- 対象期間: 2026年12月15日〜12月16日（日本時間）
+- 作成日: 2026年12月16日
+- 調査時点: 12月16日 05:05ごろ（日本時間）
 - 国内重点: SCREENホールディングス、川崎重工業、東京エレクトロン
 
 ## エグゼクティブサマリー
 
-荏原製作所とimecが、3D積層・3D NAND・先端パッケージングの新たな共同開発契約を公表した。国内では、住友電工の基地局向けGaNトランジスタの実証が報じられ、三菱商事ロジスティクスは東広島で半導体材料の温度管理物流を開始した。海外では、SamsungのHBM4E量産を2027年3月に前倒しするとの報道があった。
+ルネサスがシャープの亀山第2工場を850億円で取得する契約を締結した。三重県に300mmウエハー対応の前工程・後工程一貫ラインを整備し、まずパワー半導体を量産する計画。SK hynixはIEDMでメモリーのウエハー接合を使う開発方針を公表し、宮城県の後工程拠点については検討段階と報じられた。東京大学とJSTは、シリコン貫通ビアを使わない48枚積層の試作品を公表した。
 
-## 国内の半導体デバイス・設計
+## 国内の半導体メーカー
 
-### 住友電工、次世代基地局用の窒素極性GaN HEMTで広帯域動作を実証
+### ルネサス、亀山第2工場を850億円で取得する契約を締結
 
-- **12月10日発表、14日報道。研究開発・実証段階。** 住友電工はNEDO事業で、ゲート絶縁膜と素子構造を見直してしきい値電圧の変動を抑え、結晶成長条件などの最適化でウエハー面内の均一性を改善した。高出力GaNトランジスタを使う増幅器で400MHz帯域の負荷変調動作を実証し、高度化した5G・6G基地局への実用化を進める。 [住友電工・NEDOの共同発表](https://sumitomoelectric.com/jp/press/2026/12/prs146)・[EE Times Japanの報道](https://eetimes.itmedia.co.jp/ee/articles/2612/14/news020.html)
+- **12月15日発表・契約締結。譲渡は2027年4月9日予定。** シャープの三重県亀山市の土地・建物・付帯設備を取得し、既存の液晶パネル工場を活用して300mmウエハー対応の前工程・後工程一貫ラインを整備する。クリーンルーム改修、装置導入、品質認証を経てパワー半導体を量産し、将来はAIデータセンター向けアナログ半導体なども検討する。量産開始日と生産能力は公表していない。両社は次世代技術の協業も検討する。 [ルネサス・シャープの共同発表](https://www.renesas.com/ja/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring)
 
-### NSW、産業機器用通信SoCを手がけるアックスを完全子会社化
+## 国内の製造装置・材料・研究
 
-- **12月14日発表・取得完了。** NSWは京都市のアックスの全発行済み株式を取得し、組込みシステムと半導体の開発体制を強化する。SemiMapによると、アックスは9月18日に、産業機器の接続に用いるROS 2の分散制御通信を担うSoCの製品化を発表していた。 [NSWの開示](https://www.nsw.co.jp/ir/news_detail.html?id=893&year=)・[SemiMapの報道](https://semimap.ai/site/semiconductor-news-db/2026-12-14-nsw-soc-dfcc/)
+### 東京大学・JST、貫通ビアを使わない48枚積層を試作
 
-## 国内の製造装置・材料・物流
+- **12月15日付発表。先端パッケージングの研究・試作段階。** 有機インターポーザーを介してチップを直交方向に接続する「IntMOSAIC」で、シリコン貫通ビア（TSV）を使わずに48枚積層の試作品を実証した。AIプロセッサー向けの高帯域メモリーを想定しており、HBM4Eと同等の帯域幅や消費電力半減は研究で示した可能性。 [東京大学・JSTの発表資料](https://www.jst.go.jp/pr/announce/20261215/pdf/20261215.pdf)
 
-### 荏原製作所とimec、3D積層・3D NAND・先端パッケージングの共同開発契約
+### 住友化学、光電融合用KNN薄膜の光変調器を展示
 
-- **12月14日発表。契約締結済み。** 荏原と欧州グループ会社EPMEは、ベルギーのimecと、化学機械研磨（CMP）装置を中心とする10年の協業を基に新たな共同開発プログラムを締結した。対象は3D積層、3D NANDなどの次世代メモリー、先端パッケージング。荏原は実証データを蓄積して製品化につなげる方針で、個別装置の投入時期は公表していない。 [荏原製作所の発表](https://www.ebara.com/jp-ja/newsroom/2026/20261214-02/)
+- **12月9〜11日展示、15日報道。材料・素子の研究開発段階。** SEMICON Japanでニオブ酸カリウムナトリウム（KNN）を使う光変調器を紹介した。光学部品を半導体に近接実装するCPO向けの小型化を見込む。住友化学と九州大学は9月28日、KNN薄膜基板を用いた素子で180 Gbaudの動作を実証したと発表している。 [EE Times Japanの展示報道](https://eetimes.itmedia.co.jp/ee/articles/2612/15/news038.html)・[住友化学・九州大学の共同発表](https://www.sumitomo-chem.co.jp/news/detail/20260928.html)
 
-### 日立ハイテクアナリシス、後工程材料向けの熱機械分析装置を発売
+### 産総研、先端半導体の設計・試作を結ぶ3拠点構想
 
-- **12月14日発売発表。** 国内外向けの「NEXTA TMAシリーズ」は、同社従来機比で熱膨張率の測定精度を約2倍に高め、ガラス、ポリマー、薄膜などのサブミクロンの寸法変化を測定する。先端パッケージングなど、異種材料を積層する後工程の材料開発・品質管理に使える。 [日立ハイテクの発表資料](https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/files/2026/12/1214.pdf)
-
-### 三菱商事ロジスティクス、東広島で温度管理付き半導体材料物流を開始
-
-- **12月14日発表。サービス開始済み。** 東広島市西条地区で、化学品メーカー向けに輸入貨物の受け入れから温度管理保管、検温・検品、国内半導体工場への配送までを一貫して扱う。温度管理が必要な材料の納入拠点となる。対象材料の品目や納入先の工場名は公表していない。 [三菱商事ロジスティクスの発表](https://www.mclogi.com/information/semiconductormaterials-logistics-service)
+- **12月15日報道。拠点整備の計画段階。** 電波新聞によると、「AIST stream」は東京都内に2027年4月開設予定の設計拠点、茨城県つくば市の300mmウエハー試作・評価ライン、先端リソグラフィー工程を備え2029年度に稼働予定の北海道千歳市の拠点を結ぶ。2nm世代の研究開発から量産化への移行を支援する構想。 [電波新聞デジタルの報道](https://dempa-digital.com/article/734010)
 
 ## 海外の半導体メーカー
 
-### Samsung、HBM4Eを2027年3月に量産開始と韓国紙報道
+### SK hynix、記憶セルと周辺回路を別ウエハーに作る開発方針
 
-- **12月14日報道。量産準備と報道。** 韓国のソウル経済は業界関係者の話として、Samsung Electronicsが1c DRAMのコアダイ用ウエハーを投入し、AIアクセラレーター向けHBM4Eの量産を2027年3月に前倒しする計画だと報じた。Samsungは5月29日に12層・48GBのサンプル出荷を発表済み。公式発表は顧客の日程に合わせる方針を示しており、今回報じられた量産月や顧客による採用確定は確認できなかった。 [ソウル経済の報道（英訳版）](https://en.sedaily.com/business/2026/12/14/samsung-pulls-hbm4e-launch-forward-by-three-months-to)・[Samsungの発表](https://news.samsung.com/global/samsung-electronics-begins-shipment-of-industry-first-hbm4e-samples)
+- **米サンフランシスコで12月14日に講演、日本時間15日。同社は15日付で内容を公表。** IEDM基調講演で、メモリーセルと周辺回路を別々に製造し、ウエハー接合で統合する設計を紹介した。記憶セルの密度と周辺回路の速度・電力効率を個別に最適化する狙い。開発方針の説明で、製品名や量産時期は示していない。 [SK hynixの講演報告](https://news.skhynix.com/en/keynote-speech-in-iedm-2026/)・[日刊AI・半導体新聞の報道](https://ai-handotai.com/articles/sk-hynix-iedm-2026-peripheral-circuit)
 
-### IEDMでTSMCのA14とSK hynixの176層強誘電体NANDを発表予定
+### SK hynix、宮城県を後工程拠点の候補として検討と報道
 
-- **米サンフランシスコで12月14日午後、日本時間15日朝の講演予定。** IEEEの技術プログラムによると、TSMCはAI・高性能計算・モバイル向けの次世代前工程「A14」で、第2世代ナノシートと0.017µm²未満のSRAMセルを報告予定。SK hynixは既存NAND工程と互換性を持たせた多結晶シリコンチャネルを用い、176層の強誘電体NANDのチップレベル動作を実証した研究を報告予定。 [IEEE IEDM公式プログラム](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=20)
+- **12月15日報道。候補地の検討段階。** EDAILYは日本経済新聞の報道を引用し、半導体の組立・検査拠点の候補に宮城県が挙がっていると伝えた。ソウル経済が掲載した同社コメントでは、選択肢を検討中で決定事項はない。製品、投資額、稼働時期は確定情報を確認できなかった。 [EDAILYの報道](https://en.edaily.co.kr/news/eda202612155422/)・[ソウル経済の報道と会社コメント](https://en.sedaily.com/business/2026/12/15/sk-hynix-pushes-first-japan-packaging-base-expanding-beyond)
+
+### Broadcom・TOPPANの合弁、シンガポールでガラス基板の試作ラインと報道
+
+- **12月15日続報。試作ラインの計画が報じられた段階。** 半導体専門媒体は、合弁のAdvanced Substrate Technologies（AST）がAI半導体パッケージ向けガラス基板の試作ラインを2027年に立ち上げる計画と伝えた。両社は9月29日に現地の高性能FC-BGA基板工場の開所を発表している。今回のガラス基板ラインの公式発表は確認できなかった。 [Semicon Insiderの報道](https://www.semiconinsider.com/broadcom-and-toppan-plan-2027-glass-substrate-pilot-line-in-singapore-for-ai-chips/)・[Broadcom掲載のAST発表](https://www.broadcom.com/company/news/product-releases/64741)
+
+## 政策・供給網
+
+### 米国、裏面電源供給の設計ソフト・製造技術に輸出管理を追加
+
+- **米国12月15日付で発効。** 米商務省産業安全保障局（BIS）は、裏面電源供給に特化した設計自動化（EDA）ソフトと対象デバイスの開発・製造技術に輸出管理分類を新設した。先端ロジックの設計・製造では、対象ソフトや工程技術を国境を越えて提供する際の許可や例外の適用が関わる。 [米連邦官報](https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=31)・[TrendForceの12月15日報道](https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16/)
 
 ## 国内重点
 
-- **SCREENホールディングス**　対象期間内に、洗浄装置や先端パッケージングの接合装置などに関する新規公開情報は確認できず。 [SCREENグループニュース](https://www.screen.co.jp/news/2026)・[SCREENセミコンダクターソリューションズ](https://www.screen.co.jp/spe/)
-- **川崎重工業**　対象期間内に、ウエハー搬送ロボットや半導体工場の自動化に関する新製品・導入案件の公表は確認できず。 [川崎重工のプレスリリース](https://www.khi.co.jp/pressrelease/)・[産業用ロボットのニュース一覧](https://www.khi.co.jp/news/robot/index.html)
-- **東京エレクトロン**　対象期間内に、製造装置・プロセス技術、材料協業、生産能力増強の新規公表は確認できず。IEDM公式プログラムには、日本時間15日朝の強誘電体メモリー分科会で同社所属者が共同座長を務める予定が掲載されている。 [東京エレクトロンのニュースルーム](https://www.tel.co.jp/news/)・[IEEE IEDM公式プログラム](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=20)
+- **SCREENホールディングス**　対象期間内に洗浄、接合、製造能力増強などの新規公開情報は確認できず。公式一覧は直接取得できず、公式サイトの検索索引を参照した。 [SCREENグループニュース](https://www.screen.co.jp/news/2026)
+- **川崎重工業**　対象期間内にウエハー搬送ロボットや半導体工場の自動化に関する新製品・導入案件の公表は確認できず。 [川崎重工のプレスリリース](https://www.khi.co.jp/pressrelease/)・[産業用ロボットのニュース一覧](https://www.khi.co.jp/news/robot/index.html)
+- **東京エレクトロン**　対象期間内に製造装置、材料協業、生産能力増強の新規企業発表は確認できず。関連する成膜研究として、東京エレクトロン米国法人の研究者が共著する12月8日公開の論文では、25℃のプラズマ成膜で低誘電率のアモルファス窒化ホウ素薄膜を形成した。配線層間絶縁膜に向けた研究段階。 [東京エレクトロンのニュースルーム](https://www.tel.co.jp/news/)・[Nature Communications掲載論文](https://www.nature.com/articles/s41467-026-80097-4_reference.pdf)
 
 ## 調査上の注記
 
-- 12月15日は早朝の調査時点まで。発表日・報道日・実施日を区別して記載した。定点観測先の国内半導体メーカーでは、調査時点までに掲載対象となる新規企業発表は確認できなかった。
-- SCREENの公式一覧は直接取得できず、公式サイトの検索索引を参照した。ソウル経済は同紙の英訳版を確認した。国内報道の入口としてITmediaの半導体特集と関連媒体を参照した。 [ITmediaの半導体特集](https://www.itmedia.co.jp/keywords/semiconductor.html)・[EE Times Japan](https://eetimes.itmedia.co.jp/ee/subtop/archive/)・[EDN Japan](https://edn.itmedia.co.jp/edn/subtop/archive/)・[MONOist](https://monoist.itmedia.co.jp/mn/subtop/archive/)
+- 12月16日は早朝の調査時点までに掲載対象となる新規案件を確認できなかった。発表日、報道日、実施日は区別し、現地日付を使う場合はその旨を記した。
+- 国内報道の入口としてITmediaの半導体特集と関連媒体を参照した。 [ITmediaの半導体特集](https://www.itmedia.co.jp/keywords/semiconductor.html)・[EE Times Japan](https://eetimes.itmedia.co.jp/ee/subtop/archive/)・[EDN Japan](https://edn.itmedia.co.jp/edn/subtop/archive/)・[MONOist](https://monoist.itmedia.co.jp/mn/subtop/archive/)
