@@ -1,61 +1,62 @@
 # 半導体業界 公開情報ダイジェスト
 
-- 対象期間: 2026年12月15日〜12月16日（日本時間）
-- 作成日: 2026年12月16日
-- 調査時点: 12月16日 05:05ごろ（日本時間）
+- 対象期間: 2026年12月16日〜12月17日（日本時間）
+- 作成日: 2026年12月17日
+- 調査時点: 12月17日 05:00ごろ（日本時間）
 - 国内重点: SCREENホールディングス、川崎重工業、東京エレクトロン
 
 ## エグゼクティブサマリー
 
-ルネサスがシャープの亀山第2工場を850億円で取得する契約を締結した。三重県に300mmウエハー対応の前工程・後工程一貫ラインを整備し、まずパワー半導体を量産する計画。SK hynixはIEDMでメモリーのウエハー接合を使う開発方針を公表し、宮城県の後工程拠点については検討段階と報じられた。東京大学とJSTは、シリコン貫通ビアを使わない48枚積層の試作品を公表した。
+テキサス州はTSMCが226億米ドル規模の半導体製造拠点の用地を選定したと発表した。国内では東北大学と三井不動産が東京・東陽町で洗浄、成膜、露光、エッチング、実装などの共用設備を備える施設を計画。ソニーセミコンダクタソリューションズは、6µmピッチのハイブリッド接合で複数のロジックチップを積層した撮像素子の試作成果をIEDMで発表する日程が組まれた。
 
 ## 国内の半導体メーカー
 
-### ルネサス、亀山第2工場を850億円で取得する契約を締結
+### ソニーセミコンダクタソリューションズ、撮像素子の裏面に複数のロジックを積層
 
-- **12月15日発表・契約締結。譲渡は2027年4月9日予定。** シャープの三重県亀山市の土地・建物・付帯設備を取得し、既存の液晶パネル工場を活用して300mmウエハー対応の前工程・後工程一貫ラインを整備する。クリーンルーム改修、装置導入、品質認証を経てパワー半導体を量産し、将来はAIデータセンター向けアナログ半導体なども検討する。量産開始日と生産能力は公表していない。両社は次世代技術の協業も検討する。 [ルネサス・シャープの共同発表](https://www.renesas.com/ja/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring)
+- **IEDMの講演予定は米サンフランシスコ時間12月16日9:05、日本時間17日2:05。EE Times Japanの事前報道は15日。研究・試作段階。** Cu-Cuハイブリッド接合によるChip on Wafer（CoW）積層で、画素領域の直下に複数のロジックを置く構造。試作では6µmピッチで2つのロジックチップを接合し、動作を確認した。画素チップを大型化せず、演算や信号処理機能を追加できる構造を目指す。講演内容は公開要旨で確認した。 [IEDM公式プログラム・講演36-1](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=112)・[EE Times Japan](https://eetimes.itmedia.co.jp/ee/articles/2612/15/news081.html)
+
+### ルネサス、亀山第2工場の300mm一貫生産計画の続報
+
+- **12月16日報道、契約・共同発表は15日。譲渡は2027年4月9日予定。** シャープの三重県亀山市の工場を850億円で取得し、前工程から後工程までの一貫ラインを整備する計画。主な用途はデータセンターなどの電力変換・制御に使うパワー半導体。850億円は土地・建物・付帯設備の取得額で、追加の設備投資額、能力、量産開始日は公表されていない。 [ルネサス・シャープ共同発表](https://www.renesas.com/ja/about/newsroom/renesas-and-sharp-enter-agreement-renesas-acquire-sharp-s-kameyama-plant-no-2-and-begin-exploring)・[TECH+](https://news.mynavi.jp/techplus/article/20261216-5551105/)
 
 ## 国内の製造装置・材料・研究
 
-### 東京大学・JST、貫通ビアを使わない48枚積層を試作
+### 東北大学・三井不動産、東京に半導体の共用試作・評価施設
 
-- **12月15日付発表。先端パッケージングの研究・試作段階。** 有機インターポーザーを介してチップを直交方向に接続する「IntMOSAIC」で、シリコン貫通ビア（TSV）を使わずに48枚積層の試作品を実証した。AIプロセッサー向けの高帯域メモリーを想定しており、HBM4Eと同等の帯域幅や消費電力半減は研究で示した可能性。 [東京大学・JSTの発表資料](https://www.jst.go.jp/pr/announce/20261215/pdf/20261215.pdf)
+- **12月16日発表。2027年夏の開設計画。** 東京都江東区の三井リンクラボ東陽町1に、約500m²の「µSIC TOKYO」を開設する。洗浄、成膜、フォトリソグラフィー、エッチング、実装、評価・分析などの機器約40台のほか、EDAツールと大学スタッフによる技術支援を提供する予定。企業や研究機関が装置を共用し、設計から試作、評価まで進められる環境を整える。 [東北大学・三井不動産の共同発表](https://www.tohoku.ac.jp/japanese/2026/12/press20261216-03-semiconductor.html)
 
-### 住友化学、光電融合用KNN薄膜の光変調器を展示
+### レゾナック、インターポーザー内蔵電源ICの構想を展示
 
-- **12月9〜11日展示、15日報道。材料・素子の研究開発段階。** SEMICON Japanでニオブ酸カリウムナトリウム（KNN）を使う光変調器を紹介した。光学部品を半導体に近接実装するCPO向けの小型化を見込む。住友化学と九州大学は9月28日、KNN薄膜基板を用いた素子で180 Gbaudの動作を実証したと発表している。 [EE Times Japanの展示報道](https://eetimes.itmedia.co.jp/ee/articles/2612/15/news038.html)・[住友化学・九州大学の共同発表](https://www.sumitomo-chem.co.jp/news/detail/20260928.html)
+- **12月16日報道、展示は9〜11日のSEMICON Japan。先端パッケージングの構想・研究段階。** 「RePLIC」は厚さ130µmの電源ICをインターポーザーに内蔵し、プロセッサー直下から垂直に給電して配線を短くする構想。同社はJOINT2の試作成果も展示した。JOINT2で整えた材料・装置の開発評価基盤は、パネルレベルの有機インターポーザーを扱うJOINT3につなぐ方針。 [EE Times Japan](https://eetimes.itmedia.co.jp/ee/articles/2612/16/news054.html)・[レゾナックのJOINT2成果発表](https://eu.resonac.com/0712_26/)
 
-### 産総研、先端半導体の設計・試作を結ぶ3拠点構想
+### 日機装、パワー半導体など向けのダイボンダー3シリーズ
 
-- **12月15日報道。拠点整備の計画段階。** 電波新聞によると、「AIST stream」は東京都内に2027年4月開設予定の設計拠点、茨城県つくば市の300mmウエハー試作・評価ライン、先端リソグラフィー工程を備え2029年度に稼働予定の北海道千歳市の拠点を結ぶ。2nm世代の研究開発から量産化への移行を支援する構想。 [電波新聞デジタルの報道](https://dempa-digital.com/article/734010)
+- **12月16日報道、同社発表は7日。2027年1月から販売予定。** パワー半導体向けDB300、光デバイス向けDB200、LED向けDB100を投入する。チップを基板上に配置するダイボンディング装置で、同社の加圧焼結装置「3Dシンター」と組み合わせ、配置から接合までを提案する。 [日機装の発表](https://www.nikkiso.co.jp/news/2026/3-3d.html)・[EDN Japan](https://edn.itmedia.co.jp/edn/articles/2612/16/news050.html)
+
+### SCALE photonics、ソニー発の小型レーザーの事業化に向け2.2億円を調達
+
+- **12月16日発表。プレシード資金調達。** ソニーセミコンダクタソリューションズグループで開発された超小型・高ピーク出力のレーザー技術を事業化するスピンアウト企業が、J-KISS型新株予約権で2.2億円を調達した。オキサイドなどが出資に参加した。 [出資側のSilicon Catalyst Japan](https://sicatalyst.jp/en/first-incubation-project-scale-photonics-raises-jpy-220-million/)
 
 ## 海外の半導体メーカー
 
-### SK hynix、記憶セルと周辺回路を別ウエハーに作る開発方針
+### TSMC、米テキサス州に226億米ドル規模の製造拠点を計画
 
-- **米サンフランシスコで12月14日に講演、日本時間15日。同社は15日付で内容を公表。** IEDM基調講演で、メモリーセルと周辺回路を別々に製造し、ウエハー接合で統合する設計を紹介した。記憶セルの密度と周辺回路の速度・電力効率を個別に最適化する狙い。開発方針の説明で、製品名や量産時期は示していない。 [SK hynixの講演報告](https://news.skhynix.com/en/keynote-speech-in-iedm-2026/)・[日刊AI・半導体新聞の報道](https://ai-handotai.com/articles/sk-hynix-iedm-2026-peripheral-circuit)
+- **12月15日米現地発表、日本時間16日に報道。用地選定・建設計画の段階。** テキサス州知事は、TSMCがブラゾス郡を新拠点に選んだと発表した。第1期の雇用見込みは2,099人。州の支援には、半導体イノベーション基金からの2.3億米ドルが含まれる。TrendForceが引用する台湾報道では、2nm級以降のプロセスでAI・高性能コンピューティング・モバイル向けを製造し、2031年稼働を見込む。工程と稼働時期は報道ベース。 [テキサス州知事室](https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county)・[TrendForce](https://www.trendforce.com/news/2026/12/16/news-tsmc-accelerates-u-s-buildout-with-22-6-billion-texas-campus-for-2nm-or-beyond-eyes-2031-launch/)
 
-### SK hynix、宮城県を後工程拠点の候補として検討と報道
+### Intelと東レエンジニアリング、先端実装向け専用接合装置で協力との報道
 
-- **12月15日報道。候補地の検討段階。** EDAILYは日本経済新聞の報道を引用し、半導体の組立・検査拠点の候補に宮城県が挙がっていると伝えた。ソウル経済が掲載した同社コメントでは、選択肢を検討中で決定事項はない。製品、投資額、稼働時期は確定情報を確認できなかった。 [EDAILYの報道](https://en.edaily.co.kr/news/eda202612155422/)・[ソウル経済の報道と会社コメント](https://en.sedaily.com/business/2026/12/15/sk-hynix-pushes-first-japan-packaging-base-expanding-beyond)
+- **12月16日続報。Nikkei Asiaの初報は15日と続報各社が記載。** XenoSpectrumとDIGITIMESは、Intelが先端パッケージの供給能力増強に向けて、東レエンジニアリングと専用のチップ接合装置で協力していると報じた。対象はIntelのEMIB系パッケージに関わる接合工程。両社の共同発表は確認できず、装置の台数や増産時期も未確認。Nikkei Asiaの原文は閲覧できず、同記事を引用した続報で確認した。 [XenoSpectrum](https://xenospectrum.com/en/intel-emib-toray-bonding-equipment/)・[DIGITIMES](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=778398)
 
-### Broadcom・TOPPANの合弁、シンガポールでガラス基板の試作ラインと報道
+### 北京赛莱克斯、MEMS慣性計測ユニットを量産開始
 
-- **12月15日続報。試作ラインの計画が報じられた段階。** 半導体専門媒体は、合弁のAdvanced Substrate Technologies（AST）がAI半導体パッケージ向けガラス基板の試作ラインを2027年に立ち上げる計画と伝えた。両社は9月29日に現地の高性能FC-BGA基板工場の開所を発表している。今回のガラス基板ラインの公式発表は確認できなかった。 [Semicon Insiderの報道](https://www.semiconinsider.com/broadcom-and-toppan-plan-2027-glass-substrate-pilot-line-in-singapore-for-ai-chips/)・[Broadcom掲載のAST発表](https://www.broadcom.com/company/news/product-releases/64741)
-
-## 政策・供給網
-
-### 米国、裏面電源供給の設計ソフト・製造技術に輸出管理を追加
-
-- **米国12月15日付で発効。** 米商務省産業安全保障局（BIS）は、裏面電源供給に特化した設計自動化（EDA）ソフトと対象デバイスの開発・製造技術に輸出管理分類を新設した。先端ロジックの設計・製造では、対象ソフトや工程技術を国境を越えて提供する際の許可や例外の適用が関わる。 [米連邦官報](https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/FR-2026-12-15.pdf#page=31)・[TrendForceの12月15日報道](https://www.trendforce.com/news/2026/12/15/news-u-s-backside-power-delivery-export-curbs-take-effect-dec-15-raising-eda-access-concerns-for-tsmc-a16/)
+- **12月16日受注・量産開始、同日開示。** 北京赛微電子の子会社である赛莱克斯北京は、顧客向けに受託製造するMEMS慣性計測ユニット（IMU）のプロセスと性能の検証を終え、量産注文を受領して商業量産を開始した。顧客名と量産能力は開示していない。 [北京赛微電子の開示資料](https://static.cninfo.com.cn/finalpage/2026-12-16/1225730231.PDF#page=1)
 
 ## 国内重点
 
-- **SCREENホールディングス**　対象期間内に洗浄、接合、製造能力増強などの新規公開情報は確認できず。公式一覧は直接取得できず、公式サイトの検索索引を参照した。 [SCREENグループニュース](https://www.screen.co.jp/news/2026)
-- **川崎重工業**　対象期間内にウエハー搬送ロボットや半導体工場の自動化に関する新製品・導入案件の公表は確認できず。 [川崎重工のプレスリリース](https://www.khi.co.jp/pressrelease/)・[産業用ロボットのニュース一覧](https://www.khi.co.jp/news/robot/index.html)
-- **東京エレクトロン**　対象期間内に製造装置、材料協業、生産能力増強の新規企業発表は確認できず。関連する成膜研究として、東京エレクトロン米国法人の研究者が共著する12月8日公開の論文では、25℃のプラズマ成膜で低誘電率のアモルファス窒化ホウ素薄膜を形成した。配線層間絶縁膜に向けた研究段階。 [東京エレクトロンのニュースルーム](https://www.tel.co.jp/news/)・[Nature Communications掲載論文](https://www.nature.com/articles/s41467-026-80097-4_reference.pdf)
+- **SCREENホールディングス｜新規の半導体関連情報は確認できず。** 半導体製造装置の新製品・能力増強について、公式一覧の直接取得ができなかったため、グループおよび装置事業の検索索引を確認した。 [SCREENグループニュース](https://www.screen.co.jp/news/2026)・[SCREENセミコンダクターソリューションズ](https://www.screen.co.jp/spe/)
+- **川崎重工業｜新規の半導体関連情報は確認できず。** ウエハー搬送、半導体工場向けロボット、工場自動化を確認した。ロボット事業ニュースは検索索引を参照した。 [川崎重工業プレスリリース](https://www.khi.co.jp/pressrelease/)・[川崎重工の産業用ロボット](https://kawasakirobotics.com/jp/news/)
+- **東京エレクトロン｜新規の半導体関連情報は確認できず。** 製造装置・プロセス技術、材料関連の協業、設備投資・能力増強を日英のニュースルームで確認した。 [東京エレクトロンのニュースルーム](https://www.tel.co.jp/news/)・[英語版の2026年一覧](https://www.tel.com/news/2026/)
 
-## 調査上の注記
+## 調査範囲
 
-- 12月16日は早朝の調査時点までに掲載対象となる新規案件を確認できなかった。発表日、報道日、実施日は区別し、現地日付を使う場合はその旨を記した。
-- 国内報道の入口としてITmediaの半導体特集と関連媒体を参照した。 [ITmediaの半導体特集](https://www.itmedia.co.jp/keywords/semiconductor.html)・[EE Times Japan](https://eetimes.itmedia.co.jp/ee/subtop/archive/)・[EDN Japan](https://edn.itmedia.co.jp/edn/subtop/archive/)・[MONOist](https://monoist.itmedia.co.jp/mn/subtop/archive/)
+- 12月17日は早朝の調査時点まで。日付は原則として日本時間とし、海外発表の現地日付、日本時間、報道日を本文で区別した。 [ITmedia 半導体特集](https://www.itmedia.co.jp/keywords/semiconductor.html)
