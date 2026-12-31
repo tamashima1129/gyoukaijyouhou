@@ -1,42 +1,52 @@
 # 半導体業界ダイジェスト
 
-- 対象期間: 2026年12月30日〜12月31日（日本時間）
-- **作成日** 2026年12月31日（日本時間、午前5時台までの確認）
+- 対象期間: 2026年12月31日〜2027年1月1日（日本時間）
+- **作成日** 2027年1月1日（日本時間、午前5時台までの確認）
 
 ## 要約
 
-SK hynixはメモリー生産向けにASMLの深紫外線（DUV）露光装置を65億3,000万ユーロで調達する。国内では東京エレクトロンと東京精密のウエハープローバー増産対応が報じられた。材料では、中国のTCL中環が合肥で300mmシリコンウエハーの生産ラインを新設する計画を進める。
+台湾の後工程受託会社Chipbondはディスコの台湾法人から約15.24億台湾ドルの設備を取得した。Samsung Electronicsは2027年にDRAM向け高NA EUVの工程検証を本格化すると報じられた。台湾では大東樹脂のドライフィルムレジスト工場計画が投資審査を通過した。1月1日早朝までに確認できた新規情報は少なく、主な掲載項目は12月31日の公表・報道。
 
 ## 国内半導体メーカー
 
-確認した範囲では、対象期間内に主要な新製品、材料採用、生産増強の新規公表は見当たらなかった。装置メーカーの動きは「国内重点」を参照。
+確認した範囲で、主要な新製品、材料採用、生産増強に関する期間内の新規発表は見当たらなかった。
+
+## 国内装置メーカー
+
+### Chipbond、ディスコ台湾法人から15.24億台湾ドルの設備取得
+
+**12月31日開示｜後工程、設備取得。** 台湾の後工程受託会社Chipbond（頎邦科技）は、2026年6月2日から12月31日までにディスコの台湾法人から営業用設備一式を取得したと開示した。総額は15億2,360万2,000台湾ドル。ディスコはウエハー薄化用の研削装置やダイシング装置を扱う。開示で確認できるのは調達先と取引金額で、機種、設置先、増強能力の内訳は未公表。[Chipbondの適時開示（鉅亨網掲載）](https://news.cnyes.com/news/id/6710452)／[SemiMap](https://semimap.ai/site/semiconductor-news-db/2026-12-31-chipbond-15-24-32d1/)
 
 ## 海外半導体メーカー
 
-### SK hynix、ASMLからDUV露光装置を65億3,000万ユーロで調達へ
+### Samsung、2027年にDRAM向け高NA EUVの工程検証を本格化へ
 
-**12月30日決定・公表｜前工程・露光、装置取得計画。** メモリー半導体の中長期需要に備え、ASML NetherlandsからDUVスキャナーを調達する。設置・改造などを含む取得見込額は約9兆3,135億ウォン。装置は約2年間にわたり順次導入し、最終引き渡しは2028年12月31日を予定する。台数と導入先別の内訳は開示資料に記載がない。[SK hynixの米SEC提出資料](https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm)／[聯合ニュース](https://www.yna.co.kr/view/AKR20261230154200003)
+**12月31日報道｜前工程・露光、量産に向けた検証計画。** 朝鮮ビズによると、Samsung Electronicsは韓国・華城の研究用装置を使った取り組みに続き、2027年に量産時の歩留まりと生産性を検証する。開口数0.55の高NA EUVは、微細層で複数回の露光を減らせる可能性がある。2028年までにDRAM量産に導入する目標は、SamsungとASMLが9月8日に公表済み。追加発注台数は未公表。[朝鮮ビズ](https://biz.chosun.com/it-science/ict/2026/12/31/S2CV2EGD6NBMLDUVGLVJGTG7NA/?outputType=native)／[Samsung・ASMLの共同発表](https://investor.asml.com/news-releases/news-release-details/samsung-electronics-and-asml-expand-strategic-collaboration-next-generation-semiconductor-manufacturing)
 
-### SamsungとSK hynix、既存NANDラインの世代更新を優先と報道
+### CanSemi、広州の300mm第4期工場への増資・資金支援を承認
 
-**12月30日報道｜前工程・設備更新計画。** DIGITIMESとSEMI中国によると、2027年のNAND投資は既存ラインの更新を軸とする。Samsungは中国・西安第2工場で第9世代（V9）への切り替えを進めており、ウエハー投入規模は月約4.5万枚とされる。SK hynixは韓国・清州M15の先端NANDラインへの改修を検討しており、報道上の規模は月約2万枚。両社の正式発注、投資額、設備導入時期は未確認。[DIGITIMES](https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html?dt_ref=tag)／[SEMI中国](https://www.semi.org.cn/news_details.html?id=10642)
+**12月31日開示、12月30日株主総会で可決｜前工程、工場計画の資金手当て。** 中国の受託製造会社CanSemi（粤芯半導体）は広州市黄埔区の第4期工場を担う子会社への増資と資金支援を承認した。増資上限は71.5億元。工場計画の総投資額は252億元で、65〜22nmの特殊プロセスを対象に、シリコンフォトニクスや画像センサーなどを想定する。第4期の計画能力は300mmウエハー月4万枚。[株主総会決議（PDF）](https://www.jjckb.cn/pdfdownload/shenjscybNew/2026/12/777198784649431.pdf)／[設備計画の開示資料（PDF）](https://static.cninfo.com.cn/finalpage/2026-08-03/1225454414.PDF#page=9)／[SemiMap](https://semimap.ai/site/semiconductor-news-db/2026-12-31-cansemi-12-5b5b/)
 
-## 海外の材料・装置
+### SamsungとSK hynix、中国3工場の米国製装置搬入許可の更新を協議
 
-### TCL中環、合肥に300mmシリコンウエハー新ラインを計画
+**12月31日報道｜前工程、装置・保守部品の調達。** 聯合ニュースによると、米国現地時間12月31日に期限を迎える年間許可の更新について、両社は米商務省産業安全保障局と協議中。対象はSamsungの西安NAND工場とSK hynixの無錫DRAM工場、大連NAND工場。許可に空白が生じても設置済みの装置は使えるが、長引けば規制対象の部品や装置の搬入が遅れ、保守や世代更新に影響し得る。更新の可否は確認できなかった。[聯合ニュース](https://www.yna.co.kr/view/AKR20261231123500003)／[Electronic Times](https://en.etnews.com/20261231200006)
 
-**12月30日報道、12月29日取締役会承認・開示｜前工程用材料、生産増強計画。** 傘下の中環領先が中国・安徽省合肥市で約82億元を投じ、300mm単結晶シリコンの研磨ウエハーとエピタキシャルウエハーを生産する計画。計画能力は研磨ウエハーが月40万枚、エピウエハーが月20万枚。研磨、洗浄、エピ成長などを含み、ロジック、メモリー、画像センサーなどへの供給を想定する。取締役会で可決済みで、投資案件は株主総会の審議を要する。[TCL中環の開示（転載）](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80093127&gather=1&id=12792298)／[上海証券報（東方財富掲載）](https://finance.eastmoney.com/a/202612303967489673.html)
+## 海外の材料・後工程
 
-### AMEC、300mm向けエッチング装置の反応チャンバー出荷が2,000基超と報道
+### 大東樹脂、台湾で半導体向けドライフィルムレジストの専用工場を計画
 
-**12月30日報道｜前工程・プラズマエッチング、出荷実績。** 上海証券報によると、中国の中微半導体設備（AMEC）の誘導結合プラズマ（ICP）エッチング装置「Primo Nanova」は、反応チャンバーの世界累計出荷が2,000基を超えた。ロジック、DRAM、3D NAND向けで、装置1台に最大6基の反応チャンバーを搭載できる。[上海証券報（東方財富掲載）](https://finance.eastmoney.com/a/202612303967929481.html)／[SEMI中国](https://www.semi.org.cn/news_details.html?id=10646)
+**12月31日公表｜材料、投資審査通過。** 台湾経済部によると、大東樹脂（GRECO）は中部科学園区の二林園区に新工場と専用ラインを設け、半導体のパターン形成に使う高機能ドライフィルムレジストを開発・生産する。台湾内での材料供給拡大につながる計画で、同日の発表では個別投資額、生産能力、稼働時期は示されていない。[台湾経済部](https://www.moea.gov.tw/Mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=124984)／[中央社](https://www.cna.com.tw/news/afe/202612310203.aspx)
+
+### NVIDIA、Samsung Electro-MechanicsのFC-BGA増産に9兆ウォン投資案と報道
+
+**12月31日報道｜先端パッケージ基板、投資構想。** 韓国経済新聞は、AI半導体向けのFC-BGA基板を確保するため、NVIDIAがSamsung Electro-Mechanicsの韓国・世宗と釜山の生産設備にそれぞれ約7兆ウォンと約2兆ウォンを投じる案を報じた。同紙によれば契約は2027年1月を見込み、新工場は2029年の稼働を目指す。今回の金額と契約日程は両社の発表で確認できていない。[韓国経済新聞](https://www.hankyung.com/article/202612313542i)
 
 ## 国内重点
 
-- **SCREENホールディングス**　対象期間内に洗浄装置、材料協業、生産能力に関する新規情報は確認できなかった。公式一覧は検索索引と個別掲載を確認した。[SCREENグループニュース](https://www.screen.co.jp/en/news/2026)
-- **川崎重工業**　対象期間内にウエハー搬送や半導体工場の自動化に関する新規情報は確認できなかった。[川崎重工業のニュース一覧](https://www.khi.co.jp/news/)
-- **東京エレクトロン**　**12月30日に新規報道あり｜ウエハー電気検査、増産対応。** 日刊工業新聞系のニュースイッチはプローバーの増産対応を報道し、DIGITIMESは東京精密の増産対応も報じた。東京エレクトロンの2027年3月期の出荷台数が前期比約60％増となる見通しは、同社の上期IR資料に記載済み。期間内に同社の新規発表は確認できなかった。[ニュースイッチ報道の紹介（Alumina）](https://alumina-ai.jp/news/2026-12-30/)／[DIGITIMES](https://www.digitimes.com/news/a20261230PD226/wafer-testing-capacity-demand-tokyo-electron.html)／[東京エレクトロンの上期IR資料](https://www.tel.co.jp/ir/library/investors-guide/hq95qj0000000734-att/InvestorsGuide_J20261109_rev02.pdf#page=43)
+- **SCREENホールディングス** — 対象期間の新規半導体関連情報は確認できなかった。洗浄装置・工程開発、生産能力に関する発表を確認した。公式ニュースは検索索引を参照。[グループニュース](https://www.screen.co.jp/news/2026)／[SCREENセミコンダクターソリューションズ](https://www.screen.co.jp/spe/)
+- **川崎重工業** — 対象期間のウエハー搬送・半導体工場の自動化に関する新規発表・報道は確認できなかった。[プレスリリース](https://www.khi.co.jp/pressrelease/)／[産業用ロボットの発表一覧](https://www.khi.co.jp/pressrelease/robot/)
+- **東京エレクトロン** — 対象期間の装置・プロセス開発、材料協業、設備投資・増産に関する新規情報は確認できなかった。[ニュースルーム](https://www.tel.co.jp/news/)
 
 ## 確認範囲
 
-12月31日午前5時台（日本時間）までに同日付の主要な新規発表は確認できなかった。東京エレクトロンの増産報道はニュースイッチの紹介記事、DIGITIMESの見出し、同社のIR資料で照合した。国内記事の探索にはITmediaの半導体特集とEE Times Japan、EDN Japan、MONOistを使用した。[ITmedia 半導体特集](https://www.itmedia.co.jp/keywords/semiconductor.html)
+対象期間は日本時間。米国の許可期限は米国現地日付で、記事中では公表・報道の日付と区別した。国内の調査にはITmediaの半導体特集と関連専門媒体も参照した。[ITmedia](https://www.itmedia.co.jp/keywords/semiconductor.html)／[EE Times Japan](https://eetimes.itmedia.co.jp/ee/subtop/archive/)／[EDN Japan](https://edn.itmedia.co.jp/edn/subtop/archive/)／[MONOist](https://monoist.itmedia.co.jp/mn/subtop/archive/)
